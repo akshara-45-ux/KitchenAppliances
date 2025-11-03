@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crompton Banner Example</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="icon" type="image/png" href="data:image/webp;base64,UklGRjYNAABXRUJQVlA4ICoNAADwQwCdASqhALQAPp1GnEwlo68lIrF+AeATiWdsPA6bH8eC4foAsXKTxhgkt/z7sX1g2Jv5Lcz9x85UGsycZQ/Mw+59Ep/qeZP9t3w37keyqZq2Ex/MwX0RQjBBGVFmgfCxXjM6w4DmzFGdmv3u0M6HIsZqG4fLO2OVaLRUYliVdeqDLgrnmjW5IiFkNIxUpFOxGmi4o7Toc5MZbF9ck8CPYT8ixXaWg2S8qZ8DNs7CiMdwnXUVHJHSk06lpaWyvGQ4aLFmiT/VlBeGmAcPwc97se65w1ce22JC4HgwHHPcR/oZoaQgSbh3nfX9rP9VMH8czuD6j9/I153zzadEqJ4w6pXiuVNc97gytuBNCYjxgkHXKiRJEWebnXuyrY30Aw3Kvr01p/2cBnOkRsZ4QFrxPcrcWZFhP1BrqF/QAALDQGs7eY26qFCwSsTL3J46Y9ztMr5eDMzsxQ5JE8LMVpHd/MkDM2rFPEOTDgSFHhEtH/eFpUHo8D0+MhxTy9K3mqwaasBtJZP0l/U56gJu7eerI+PVp36C908+m0srU71pkTT5yUGZsR1avtLrigstXMnJjN/6znjGRTRJPDWM69ApUS5dVAOnSGZvlZuyxxptYl/lHT71K7n7fNfj3K18GWtZgS6HshqOgwVOFc8g7H4frDdlTtBjh6q8yJ4k5vtUZV3cELVdyf1J3WteOVFDFumB4vWxNjbDpVGpDSSAxEj4X9KPjLzSTgAA/vBnT+ILfiRRODlQ2e7rHtKrdZ/yOXFHkhDPnGuT8zONumsTo+Q3SX5pxSQKWFtTrcQpzuNKpdm5lYNpJKetUGVuMRft0ckiNvwb4c35z+DggbIUG8iXAhxTRKbv8086dNAMxKJ4nfSgHkw1odODPUU6H5VeMOQJJqt+ZyBZJZBh5N0Q5i6Bj7UmRe9O/2nvQ5+mtJ5HsQ6fbSK3nHlNxuKSjx6NugHbWLww5VSmAPEr7qGW0nx6NF4JHyQdZ/66VZ1EK2gdppuH00JjltPsEkpN+Hb9KEqQB3GM9DUWYs3NbbdTuHYJkZSgDZMPUuPE1RFVdqlo+W0/ruwpZD96YUFh5KrvGXgu39W7vfxpi/qmSib8ibz5QpV7SV7GCk9N5djzr2nlufSdYlkSOdN1bOXN0cFolKjTLZc4208NuNkqE0jU9LzBezpcra0RhHuL2SzLKI7EikRmABrgIilPY5tJpdqgChE79//kYoFbDLTjAnP/nYSAIvMpI3VOFlRHD81vQsmDVCG5x0OTDwbKOLQ8zvGFnuhtW25CsBjy8nbr9Z7vS0udOeIRshGCbFWgA63V8jpwyqXqr+s2/XxlhDbmcW3T1SYDCFEOAMhi03A87MEPsOSHBq9fF67GHbDvJHwPO/L2MNonOz6D0NBfdKECJuCHeLPoJCzctcM+LsZjuWkVpHLcpQ6P9WLbbhHlTy+oP/9TvgRPOMPH8g/Iwc6d9aqa2mjMa6KUAVq6yi0seREVm+hd/vsbXdf+qYT3bl3b5eBKO334/BtHI3aDHeanYMHssePGsJjtwDf51fZ7TS0Y8244Kdi2G17WcWhJd1DGi9G03xn3hkWELEk8gawZ38Wg5mHrUwhML+Ki4a0QpfwNvHEOFz8ZahUf9AZxdOu0aTfkSTb5cIx3AVtFcSPKdgMepZqoaHGEsioGh0SOY5PWaPlD5TTRVozrn4u+8b9Rsv6vks+sqgwsfMicvIJqmOTwXmPj3ycHCzuQ14PF6BmzmX0gn25dRm2/b2ZiHSDB7boKwGQLYBdVI/sFIR5+PUAMT9PUVZfnBx1l52nlEBLDpTUH0fqD/2kSGMVfZxM/ERWy9eMJxe6cI2cgmio9FL/Iy03AuS0VKIjSPa2TnvntsjEojDYrux8z3NaIhMiXNp+AE0IvN9fkf3Xc//slfClillQSDqlNfGLUKvm9eznLrKrzqEM3Xz7C+esU+Ur9PLMhUx+WZanhN3HxmD/0yuhriO8p7HozZcJjOKlfrT3PCMppOknr9JmY2I3SYNlDAsYpbUfmzdCKghmSgzXu33Z7QVsstldm2TnKaLdWHnpS+o+CE4SuvGZ9sNOy4g2W5rKj3TRAu3ruUZRywsco2zI1/bLKN/2VOFuJFnzMSrghvaLlbjKdYfXCZwYyKgzRWoa9msVVUVIC6ObE7t++lCiuwsadzfH53Npwp6VoupUAl+F75ngNSXpG8zKvB7mmziLyTJfu8bZJexN2BD35sKojCTWu3Aw0UT+cGCfTRx+0zs8z9RHXH/cCVIr1uTGWf8NHnG29yEFfr80YAMMqprPljJsuvnHEproGOktzCeZUfOr1VoDWtOxmtFDVZjCn1ABze2ae90tc1vRCGH2Cew23Ttz+TwrsQXZCbUOtpbkXerybCp9sgsv6AZEcxNltS6bwmaj3aImAs/X/q1Ttwf/i30HuCYSwtB7AOA5htRpBeBtV/Xxl0cx6oIDfrlAucwn4kHoLW+o+Uqb33xX/wM2Glq2McU8bJrdgVTJGq4vc78K94TCTJPqB0uty/usLaYvQnKksJch5t1NPzR6t+Rl5KLhqlrQ/knO2Fn0on/WN/KqfMXXFu1hjdyjpHh+phsrrnm7E2nQDFb7vtbALBXFAhZpOhpPBwkqquO/y5atfQM+z9HX6H0Yarqd3pUC7VeFbT7q6B5XnuLu2A0lUwWlYqf8096QyDSrHN2HsvmX2WXpnB1OVBf5vJbczAMg4jl+35+TF+z8DE9ZpUswq02l2mxhaKUv3UyEkwVhLOabm8HJVJeDRdUSHMV6okyB5I00KJ9BbAPV+/+GkLma/qqw++Qd1hTDPtcuqCWhS7PCROuCfWVl0yy4UJ2Le55zng1kwXoIVnS/kIuRpBa8d/5YEbssKABafjkK3ZQHbWoQBmrk93FjuKBMHRmJQ7b/jVVmcbmvEePKIIGPOrB0lYGjlbxtVSfvzsiEEwGtlPK9jXJzZuxAlZSKF/N+0UP0hFLNuCmap2ANWXXgATHysK8y8St8n8QyF/PMNC1GylYVRkSg7ydLdsHrO1DlZOIghqW5Huz0SEvuQA0i8DXyFPFZ/g2/EG1NPOVNToor+jzRivKu9JH29HuGaMU3g91wm1nxcznd6S2028MsW/b9Oe8GvuXNCa5bTRVwbYWVzJj1SUE9qTq7CC33VQWkT3QbrP7yc9JwlPsodCHNNERCN2I8pOeXqG0jPBfj/xdo7dmlt7Ja3ZuIrs1wy8RmH5rqxCa15eUy+7Gl1TK399NdR/kTB2WYDw0CZM00/4Mu3JkoPOMtojyt1y84J8BRDzk4zP/PjOgD0rzH43u7eBL36uy6y57LhOLtNf51opjapu6n0ZWtTY6Ko5OllN+1a+llix2w1FT+lmAGLsU8om+V4FJzgmRt3ykyWcKKbhnvQEldwI5TMJy8DzdO3tRtmo3Jv8eJvIv4tyyhFq/voXiVW0wl1DwsZ45N7FBb3cMXe9kTcRphEGHEvnVkTXunecyrQSKWg8LaxxlZh7L4biDuM0FjyOIWIj4n6yUrVrHgqbSystLG9Xv+l2B4mx3Ub55zgeRq8vNe3Zof0od+W7HB7LiBI7J+OhN2N4MENeGBGkxRJeSA4GSovZc7NPDfpz1RQi+SaZI2Ew2zjkAjD8o0MCYAG1GyYA4QxsTnQf1poWx5Z8Y8qdbFGogEysftfP7zEh+bAhceMOPqQZQZVBt6Q/esMioHwwG+tXtF7Lx3W0Dqj33aSvacRxweCKef6xW2/N0E1iX91ENNGYLpdb73voddCxnusJfpzGL/gw8J2t+RuLIDZSS9rQ2Y3G1FZmhTFT06RmPLSjYh4Dybd4IuyZFf1q5Dn9UjP80FFeWQauh4wpsiJ4efrc5+dk/w71tMeLKVVtDvXLG6q+wwYMsdDAdUPFeCt5bqQjFkEKx7Q5qvWJwuo3CcfPCTPdAFXbRYPSQ8EDAREProALZ3EImb6ZWO66zyQfLq5ilIIuJjXxXXuXM97u8A+hzBnoceR26z1B13DSjbSV9aeiJPJjwOevQL4VxiyN4hXNUxtSRIynSovKWiivqVJzhl8T2w0zl5Rsjwl5egD3U2FLHR0xVcd9DWNEyMizpsK+kJjp+GijRUPhGkvwWvz0nbxEuGZcNao7yKSg3edvJ38sj4n1BePsvLOrXWnMohzhSG4SNGzKZS67K9kvFN0reXy0S2IkLoZCrS4JdaXqafm1Au8bfn4yZjAJvvCK1wuw9dbc/XCnaTNhOoISt4mAN9FHRz9v1zHJ2VHctmof/awRraMxd1xMFAvFQHkp7kT9GjbqWgapNTRvK/xyQShSz6q47u6FbzbHUP8CCsrBVcksyjebEE2BGzyFheU0vywYCLoCjgz4UjmYWxYAu6nFC8Zm0FWzmQgeCtQKrSBWeEmvWdC8NCoT2s7871SQxooLOZs2ulccb7g2KNWnQZRGDtzkSQgQpbV4DP+xsteEXZF+EDNacuKiRZke6jAdmd66EP2QAAA">
+
+
+    <style>
+        /* ✅ Hero Section Styling */
+        .hero {
+            background-image: url('https://www.crompton.co.in/wp-content/uploads/2024/03/Cooking-Companions-Banner.jpg');
+            /* replace with your image */
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            color: #333;
+        }
+
+        .hero-overlay {
+            background: rgba(255, 255, 255, 0.6);
+            padding: 50px;
+            border-radius: 10px;
+            max-width: 550px;
+            margin-left: 5%;
+        }
+
+        .hero h1 {
+            font-weight: 700;
+            color: #000;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #444;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: #004aad !important;
+        }
+
+        .nav-link {
+            color: #222 !important;
+            font-weight: 500;
+        }
+
+        .nav-link:hover {
+            color: #007bff !important;
+        }
+
+
+        .section-title {
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.8rem;
+            margin: 40px 0 20px;
+            color: #12263f;
+        }
+
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            border-radius: 15px 15px 0 0;
+            object-fit: contain;
+            height: 220px;
+            padding: 10px;
+        }
+
+        .card-body {
+            text-align: left;
+        }
+
+        .compare {
+            font-size: 0.8rem;
+            color: #555;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            margin-bottom: 8px;
+        }
+
+        .price {
+            font-weight: 700;
+            color: #004aad;
+        }
+
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            filter: invert(1);
+        }
+
+        .carousel-control-prev,
+        .carousel-control-next {
+            width: 5%;
+        }
+
+        .appliance-section {
+            background-color: #fff;
+            padding: 70px 0;
+        }
+
+        .appliance-section h2 {
+            font-size: 2rem;
+            font-weight: 700;
+            text-align: center;
+            color: #12263f;
+            margin-bottom: 15px;
+        }
+
+        .appliance-section p.lead {
+            max-width: 850px;
+            margin: 0 auto 50px;
+            text-align: center;
+            color: #555;
+            font-size: 1rem;
+            line-height: 1.8;
+        }
+
+        /* ====== Card Styling ====== */
+        .appliance-card {
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            transition: all 0.3s ease;
+            height: 100%;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .appliance-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+        }
+
+        .appliance-card img {
+            width: 100%;
+            max-height: 220px;
+            object-fit: contain;
+            margin-bottom: 20px;
+        }
+
+        .appliance-card h5 {
+            font-weight: 700;
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+
+        .appliance-card p {
+            color: #555;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .appliance-section h2 {
+                font-size: 1.5rem;
+            }
+        }
+
+        .why-choose {
+            padding: 60px 0;
+            background-color: #fff;
+        }
+
+        .why-choose h2 {
+            text-align: center;
+            font-weight: 700;
+            color: #0a0a0a;
+            margin-bottom: 50px;
+            font-size: 1.9rem;
+        }
+
+        /* ====== Icon Boxes ====== */
+        .feature-box {
+            text-align: center;
+            padding: 10px 30px;
+            position: relative;
+        }
+
+        .feature-box img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 15px;
+        }
+
+        .feature-box h6 {
+            font-weight: 600;
+            color: #000;
+        }
+
+        /* ====== Divider Lines ====== */
+        .divider::after {
+            content: "";
+            position: absolute;
+            top: 20%;
+            right: 0;
+            height: 60%;
+            width: 1px;
+            background-color: #dcdcdc;
+        }
+
+        @media (max-width: 768px) {
+            .divider::after {
+                display: none;
+            }
+        }
+footer {
+      background-color: #0d4a73;
+      color: #fff;
+      padding: 60px 0 30px;
+      font-size: 15px;
+    }
+
+    footer h5 {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 20px;
+    }
+
+    footer a {
+      color: #cde3f4;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 8px;
+      transition: color 0.3s;
+    }
+
+    footer a:hover {
+      color: #ffffff;
+    }
+
+    .footer-divider {
+      border-left: 1px solid #2b6c9b;
+    }
+
+    .footer-contact i {
+      font-size: 18px;
+      color: #fff;
+      margin-right: 8px;
+    }
+
+    .subscribe-box {
+      background-color: #0c3e60;
+      border-radius: 30px;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+    }
+
+    .subscribe-box input {
+      background: none;
+      border: none;
+      color: #fff;
+      width: 100%;
+      outline: none;
+      padding: 8px;
+    }
+
+    .subscribe-box button {
+      background-color: #fff;
+      color: #0d4a73;
+      border: none;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-weight: 600;
+    }
+
+    .subscribe-box input::placeholder {
+      color: #a0c3dd;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      padding-top: 20px;
+      border-top: 1px solid #2b6c9b;
+      color: #aac8de;
+      margin-top: 40px;
+      font-size: 14px;
+    }
+
+
+
+
+
+    </style>
+
+
+</head>
+
+<body>
+
+    <!-- ✅ Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand" href="#">Crompton</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#">Categories</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Customer Care</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./search.html">Search</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">More</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ✅ Hero Section -->
+
+    <div id="carouselExampleSlidesOnly" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://www.crompton.co.in/cdn/shop/files/1920x900_1920x.jpg?v=1728411484"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://cdn.vectorstock.com/i/500p/14/37/kitchen-appliances-horizontal-web-banner-vector-45811437.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+            <div class="carousel-item">
+                <img src="https://cdn3.f-cdn.com/contestentries/141674/14288329/54c87f46e67fa_thumb900.jpg"
+                    class="d-block w-100" alt="...">
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ✅ Section Title -->
+    <h2 class="section-title">🌞 Featured Kitchen Appliances 🌞</h2>
+
+    <!-- ✅ Bootstrap Carousel -->
+    <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner px-4">
+
+            <!-- ✅ Carousel Item 1 -->
+            <div class="carousel-item active">
+                <div class="row justify-content-center">
+
+                    <!-- Product 1 -->
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/AmeoNeo750Frontview.webp?v=1702271497&width=350"
+                                class="card-img-top" alt="Mixer Grinder">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton Ameo Neo 750-Watt Mixer Grinder</h6>
+                                <p class="price">MRP ₹6,100.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/Untitled-1_54b0a178-e94f-4171-939e-a61cee846c62.png?v=1694611725&width=350"
+                                class="card-img-top" alt="Air Fryer">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton NourisPro DG 4.5L Air Fryer</h6>
+                                <p class="price">MRP ₹10,800.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/Untitled-1_08d81a95-8029-4432-9bb4-a9291fa473c4.png?v=1694612954&width=350"
+                                class="card-img-top" alt="Panini Maker">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton QuickServe 2 Slice Panini Maker</h6>
+                                <p class="price">MRP ₹3,000.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/ICT2100WTopView.webp?v=1685108155&width=350"
+                                class="card-img-top" alt="Induction Cooktop">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton Instaserve Slim 2100 W Induction</h6>
+                                <p class="price">MRP ₹5,400.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+
+
+
+            <!-- ✅ Carousel Item 2 -->
+            <div class="carousel-item">
+                <div class="row justify-content-center">
+                    <!-- Repeat products with new ones -->
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/Untitled-1_54b0a178-e94f-4171-939e-a61cee846c62.png?v=1694611725&width=350"
+                                class="card-img-top" alt="Toaster">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton ToastPro 2 Slice Toaster</h6>
+                                <p class="price">MRP ₹2,800.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/Untitled-1_54b0a178-e94f-4171-939e-a61cee846c62.png?v=1694611725&width=350"
+                                class="card-img-top" alt="Kettle">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6></h6>
+                                <p class="price">MRP ₹1,900.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <div class="card">
+                            <img src="https://www.crompton.co.in/cdn/shop/files/Untitled-1_08d81a95-8029-4432-9bb4-a9291fa473c4.png?v=1694612954&width=350"
+                                class="card-img-top" alt="Oven">
+                            <div class="card-body">
+                                <div class="compare">
+                                    <input type="checkbox"> ADD TO COMPARE
+                                </div>
+                                <h6>Crompton BakePro OTG 25L Oven</h6>
+                                <p class="price">MRP ₹6,500.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ✅ Carousel Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+
+    <section class="appliance-section">
+        <div class="container">
+
+            <!-- Title -->
+            <h2>Kitchen Appliances Designed to Enhance Your Culinary Journeys</h2>
+            <p class="lead">
+                Crompton’s innovative range of kitchen appliances is designed to inspire you every day.
+                Our premium kitchen appliances blend into your lifestyle with ease to offer unparalleled,
+                long-lasting, state-of-the-art comfort. Whether you are a professional chef or an
+                enthusiastic home cook, start your culinary quest with the perfect solutions from Crompton.
+            </p>
+
+            <!-- Cards -->
+            <div class="row g-4 justify-content-center">
+
+                <!-- Card 1 -->
+                <div class="col-md-5">
+                    <div class="appliance-card text-center text-md-start">
+                        <img src="https://www.crompton.co.in/cdn/shop/files/600_600x.png?v=1728407730"
+                            alt="Mixer Grinder">
+                        <h5>Mixer Grinder and Blender</h5>
+                        <p>
+                            Explore an array of <b>Mixer Grinder and Blender</b> appliances, such as mixer grinders and
+                            choppers,
+                            perfectly suited to enhance your cooking and simplify your kitchen tasks.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-md-5">
+                    <div class="appliance-card text-center text-md-start">
+                        <img src="https://www.crompton.co.in/cdn/shop/files/1200w_ICT_top_viewww_600x.png?v=1691066932"
+                            alt="Cooking Appliances">
+                        <h5>Cooking</h5>
+                        <p>
+                            From baking in the OTG to guilt-free frying with air fryers, discover our range of
+                            <b>cooking appliances</b> for perfectly cooked food every time.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="container">
+            <h2>Why To Choose Crompton Kitchen Appliances</h2>
+
+            <div class="row justify-content-center align-items-center">
+                <!-- Feature 1 -->
+                <div class="col-md-4 feature-box divider">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" alt="Stylish Design">
+                    <h6>Stylish Design</h6>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="col-md-4 feature-box divider">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2653/2653461.png" alt="Smooth Operation">
+                    <h6>Smooth Operation</h6>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="col-md-4 feature-box">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="Long Life">
+                    <h6>Long Life</h6>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer>
+    <div class="container">
+      <div class="row">
+        <!-- Categories -->
+        <div class="col-md-3 mb-4">
+          <h5>Our Categories</h5>
+          <a href="#">Fans</a>
+          <a href="#">Lights</a>
+          <a href="#">Water Heaters</a>
+          <a href="#">Air Coolers</a>
+          <a href="#">Home Appliances</a>
+          <a href="#"><strong>Kitchen Appliances</strong></a>
+          <a href="#">Built-in Kitchen Appliances</a>
+          <a href="#">Pumps</a>
+        </div>
+
+        <!-- Need Help -->
+        <div class="col-md-3 mb-4">
+          <h5>Need Help</h5>
+          <a href="#">Privacy Notice</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Warranty & Support</a>
+          <a href="#">Service Center</a>
+          <a href="#">Contact Us</a>
+          <a href="#">ISO Certificates</a>
+        </div>
+
+        <!-- Crompton Info -->
+        <div class="col-md-3 mb-4">
+          <h5>Crompton</h5>
+          <a href="#">About Us</a>
+          <a href="#">Investors</a>
+          <a href="#">Careers</a>
+          <a href="#">Store Locator</a>
+          <a href="#">Blog</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">CSR</a>
+          <a href="#">EPR Policy</a>
+        </div>
+
+        <!-- Contact & Subscribe -->
+        <div class="col-md-3 mb-4 footer-divider ps-md-4">
+          <h5>Customer Care</h5>
+          <p>For any issues related to our products, call or message us:</p>
+          <p class="footer-contact">
+            <i class="bi bi-telephone"></i> 9228880505  
+            <br>
+            <i class="bi bi-whatsapp"></i> WhatsApp
+          </p>
+
+          <h5>Address</h5>
+          <p>
+            Crompton Greaves Consumer Electricals Limited,<br>
+            05GBD, Godrej Business District, Pirojshanagar,<br>
+            Vikhroli (West), Mumbai, Maharashtra - 400079
+          </p>
+
+          <h5>Sign up for Crompton updates</h5>
+          <div class="subscribe-box">
+            <input type="email" placeholder="Enter your email ID here">
+            <button>Subscribe</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        © 2025 Crompton - All Rights Reserved
+      </div>
+    </div>
+  </footer>
+
+
+
+
+</body>
+
+</html>
